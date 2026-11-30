@@ -1,7 +1,7 @@
 # Homebrew formula TEMPLATE for the shelf CLI.
 #
 # This is a template — the release pipeline (.github/workflows/release.yml)
-# renders it (substituting 0.1.9 and the per-platform {{URL_*}} /
+# renders it (substituting 0.1.10 and the per-platform {{URL_*}} /
 # {{SHA_*}} pairs) and pushes the result to amitray007/homebrew-tap as
 # Formula/shelf.rb. Do NOT hand-edit the rendered formula in the tap — this
 # template is the source.
@@ -18,30 +18,30 @@
 class Shelf < Formula
   desc "Publish, version, inspect, and share Shelf artifacts from the terminal"
   homepage "https://github.com/amitray007/shelf"
-  version "0.1.9"
+  version "0.1.10"
   license "MIT"
 
   depends_on "node"
 
   on_macos do
     on_arm do
-      url "https://github.com/amitray007/homebrew-tap/releases/download/shelf-v0.1.9/shelf-0.1.9-darwin-arm64.tgz"
-      sha256 "3ec9c0f9ed3b026caba773bd24a27d007961910fbd549c573d107f5a9a8e723c"
+      url "https://github.com/amitray007/homebrew-tap/releases/download/shelf-v0.1.10/shelf-0.1.10-darwin-arm64.tgz"
+      sha256 "6fcb706dee48940e56b3281940e07d597382f3e399c9995119b7a5e69837a7bf"
     end
     on_intel do
-      url "https://github.com/amitray007/homebrew-tap/releases/download/shelf-v0.1.9/shelf-0.1.9-darwin-x64.tgz"
-      sha256 "a92a6c34df8f57892c91d0d31a9ef665f14c4ad2ae846fa7340bbd0f552a175c"
+      url "https://github.com/amitray007/homebrew-tap/releases/download/shelf-v0.1.10/shelf-0.1.10-darwin-x64.tgz"
+      sha256 "5033b84894a017434357be190bed542ee3ec0a031ea246fb9fdd6db1c1c62fdd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/amitray007/homebrew-tap/releases/download/shelf-v0.1.9/shelf-0.1.9-linux-arm64-gnu.tgz"
-      sha256 "c1743d61de1858d191fe184cfdc80f47bfcd3a7e693c9f52af3c7b357d53bbe0"
+      url "https://github.com/amitray007/homebrew-tap/releases/download/shelf-v0.1.10/shelf-0.1.10-linux-arm64-gnu.tgz"
+      sha256 "0f7f482929cf0e795d1df0861c9801d82c246857b064b50aab4ce6088b61032d"
     end
     on_intel do
-      url "https://github.com/amitray007/homebrew-tap/releases/download/shelf-v0.1.9/shelf-0.1.9-linux-x64-gnu.tgz"
-      sha256 "ab1a33a07e00df986404abb8cfa62e461837f54981f41cdbef84d2d939ed2230"
+      url "https://github.com/amitray007/homebrew-tap/releases/download/shelf-v0.1.10/shelf-0.1.10-linux-x64-gnu.tgz"
+      sha256 "49732bbd7406254f1bd6ba9830ebaa3281bd9f5ac5faf1c717bd93db8d5de3b6"
     end
   end
 

@@ -1,7 +1,7 @@
 # Homebrew formula TEMPLATE for the silo CLI.
 #
 # This is a template — the release pipeline (`.github/workflows/release.yml` on
-# a `cli-v*` release) renders it (substituting 0.1.4 / https://github.com/amitray007/homebrew-tap/releases/download/cli-v0.1.4/silo-cli-0.1.4.tgz / 7c546ebcf922bf6946a90834a3a68d0978be2b31d002ca27b00e5118d7548d63)
+# a `cli-v*` release) renders it (substituting 0.1.5 / https://github.com/amitray007/homebrew-tap/releases/download/cli-v0.1.5/silo-cli-0.1.5.tgz / 3759c9d6455bf8e78d5975bf7fe6ffd64ed780fd176300df64c0e746781e018b)
 # and pushes the result to `amitray007/homebrew-tap` as `Formula/silo.rb`. Do
 # NOT hand-edit the rendered formula in the tap — this template is the source.
 #
@@ -18,9 +18,9 @@
 class Silo < Formula
   desc "Terminal client for silo — capture, search, list, and open your links"
   homepage "https://github.com/amitray007/silo"
-  version "0.1.4"
-  url "https://github.com/amitray007/homebrew-tap/releases/download/cli-v0.1.4/silo-cli-0.1.4.tgz"
-  sha256 "7c546ebcf922bf6946a90834a3a68d0978be2b31d002ca27b00e5118d7548d63"
+  version "0.1.5"
+  url "https://github.com/amitray007/homebrew-tap/releases/download/cli-v0.1.5/silo-cli-0.1.5.tgz"
+  sha256 "3759c9d6455bf8e78d5975bf7fe6ffd64ed780fd176300df64c0e746781e018b"
   license "MIT"
 
   depends_on "node"
